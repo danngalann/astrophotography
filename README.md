@@ -12,11 +12,11 @@ pnpm dev
 ## Docker
 
 The production image uses Next.js standalone output, runs as a non-root user,
-and joins the external `proxy` Docker network without publishing a host port.
+and joins the external `zone-astro` Docker network without publishing a host port.
 Create that network once if it does not already exist:
 
 ```bash
-docker network create proxy
+docker network create zone-astro
 make deploy
 ```
 
