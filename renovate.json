@@ -6,5 +6,9 @@
   "platformAutomerge": true,
   "vulnerabilityAlerts": {
     "automerge": true
+  },
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": false
   }
 }
